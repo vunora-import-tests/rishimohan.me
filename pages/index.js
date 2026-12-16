@@ -286,7 +286,7 @@ export default function Home({ allPosts, allProjects, post }) {
         </div>
         <div className="pt-6 pb-2">
           <h2 className="text-xl font-medium text-black dark:text-white mb-4">
-            {f.heading_2 ?? 'Side-projects'}
+            {f.heading_2 ?? 'Side-projects w1216'}
           </h2>
           <div className="mt-4 grid grid-cols-2 md:grid-cols-3 gap-4">
             {allProjects?.map((project) => (
