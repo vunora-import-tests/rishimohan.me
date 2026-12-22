@@ -28,7 +28,7 @@ export default function Blog({ allPosts }) {
       />
 
       <ContentWrapper width="620px">
-        <h2 className="font-medium text-black text-2xl mb-4 mt-4">{f.heading_1 ?? 'Blog'}</h2>
+        <h2 className="font-medium text-black text-2xl mb-4 mt-4">{f.heading_1 ?? 'Blog (Walk two repo)'}</h2>
         <BlogList data={allPosts} />
       </ContentWrapper>
     </>
