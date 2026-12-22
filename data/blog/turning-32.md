@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Turning 32 (Walk two repo)"
+title: "Turning 32"
 date: 2026-05-09 13:00:00 +0530
 categories: personal
 excerpt: On a beautiful sunny evening in Dubrovnik, Croatia, I stepped up calendar-wise. I didn't mean to make it special, but somehow it did become special
