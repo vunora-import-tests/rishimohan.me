@@ -106,7 +106,7 @@ export default function Home({ allPosts, allProjects, post }) {
     className: "bg-slate-50 text-slate-800",
   },
   {
-    text: (f.text_7 ?? 'From India, based in Berlin'),
+    text: (f.text_7 ?? 'From India, based in Berlin (Walk 22 Dec repo)'),
     icon: <MapPinSimple />,
     className: "bg-yellow-50 text-yellow-800",
   },
