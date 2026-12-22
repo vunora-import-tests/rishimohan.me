@@ -12,7 +12,7 @@ export default function Blog({ allPosts }) {
   return (
     <>
       <NextSeo
-        title={f.nextseo_title_1 ?? 'Blog - Rishi Mohan (Walk two)'}
+        title={f.nextseo_title_1 ?? 'Blog - Rishi Mohan'}
         description={f.nextseo_description_1 ?? 'I\'m a designer and front-end engineer by profession. I like to travel, take photos and binge try Cafes and Restaurants.'}
         openGraph={{
           site_name: "Blog - Rishi Mohan",
