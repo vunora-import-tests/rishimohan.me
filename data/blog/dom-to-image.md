@@ -1,7 +1,7 @@
 ---
 
 layout: post
-title: "DOM element to Image and saving image to Clipboard in JS (Walk 22 Dec repo)"
+title: "DOM element to Image and saving image to Clipboard in JS"
 date: 2021-12-22 00:00:00 +0530
 categories: JavaScript
 type: link
