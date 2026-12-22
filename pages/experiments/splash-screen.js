@@ -96,7 +96,7 @@ export default function Splash() {
               )}
             >
               <img
-                src={f.image_src_1 ?? 'https://pub-f30d0521fffc47dd99f79ce4af6e55c9.r2.dev/upwards-icon.webp'}
+                src={f.image_src_1 ?? '/images/experiments/kizie-icon.png'}
                 className="w-[64px] h-[64px] shadow-lg rounded-2xl"
               />
             </div>
