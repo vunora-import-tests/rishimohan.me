@@ -449,7 +449,7 @@ export default function Home({ allPosts, allProjects, post }) {
         <div>
           <div className="flex items-center mt-10 gap-3">
             <h2 className=" text-xl font-medium text-black dark:text-white">
-              {f.heading_4 ?? 'Photos'}
+              {f.heading_4 ?? 'Photos from code'}
             </h2>
             <Link
               className="bg-transparent border-gray-200 dark:border-gray-700/70 border text-sm px-2 py-px rounded-lg flex gap-1 items-center"
