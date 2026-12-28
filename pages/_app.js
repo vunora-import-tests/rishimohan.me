@@ -7,6 +7,7 @@ import MainLayout from "layouts/main";
 import { DefaultSeo } from "next-seo";
 import Script from "next/script";
 import { useRouter } from "next/router";
+import { vunoraPagesPage as __vunoraPagesPage } from "../lib/vunora";
 
 function MyApp({ Component, pageProps }) {
   const router = useRouter();
@@ -88,4 +89,5 @@ function MyApp({ Component, pageProps }) {
   );
 }
 
-export default MyApp;
+// Vunora: the header and footer drawn here take Vunora's words from the page, so the HTML the server sends holds them.
+export default __vunoraPagesPage(MyApp);
